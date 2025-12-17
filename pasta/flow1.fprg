@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="flow1"/>
+        <attribute name="authors" value="TDS25"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-05-15 04:42:11 "/>
+        <attribute name="created" value="VERTMjU7REVTS1RPUC0wT0dVTzBKOzIwMjUtMDUtMTU7IjA0OjMzOjIxICI7MjU5Mw=="/>
+        <attribute name="edited" value="VERTMjU7REVTS1RPUC0wT0dVTzBKOzIwMjUtMDUtMTU7IjA0OjQyOjExICI7MTsyNzAw"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="nota1, nota2, nota3, nota4" type="Real" array="False" size=""/>
+            <output expression="&quot;insira a primeira nota&quot;" newline="True"/>
+            <input variable="nota1"/>
+            <output expression="&quot;insira a segunda nota&quot;" newline="True"/>
+            <input variable="nota2"/>
+            <output expression="&quot;insira a terceira nota&quot;" newline="True"/>
+            <input variable="nota3"/>
+            <output expression="&quot;insira a quarta nota&quot;" newline="True"/>
+            <input variable="nota4"/>
+            <assign variable="resultado" expression="nota1 + nota2 + nota3 / nota4"/>
+            <output expression="&quot;a medida da nota &#233; &quot; + resultado" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

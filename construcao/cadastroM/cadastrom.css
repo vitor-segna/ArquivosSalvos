@@ -1,0 +1,104 @@
+body {
+    background-color: #D9D9D9;
+    /* Fundo cinza claro */
+    font-family: Arial, sans-serif;
+}
+
+
+/* ==================================== */
+/* FORMULÁRIO E CARTÃO (CARD) */
+/* ==================================== */
+
+/* Fundo amarelo para o Cartão de Formulário */
+.custom-card {
+    background-color: #fcd378 !important;
+    /* Cor de fundo amarelo do quadrado principal */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border: none !important;
+}
+
+/* Título Marrom */
+.custom-title {
+    color: #A52A2A !important;
+    /* Marrom escuro */
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Botão Enviar (Cinza Claro) */
+.custom-btn {
+    background-color: #E0E0E0 !important;
+    /* Cor cinza claro do botão */
+    color: black !important;
+    padding: 10px 20px;
+    border: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.custom-btn:hover {
+    background-color: #cccccc !important;
+    /* Cinza um pouco mais escuro */
+}
+
+/* Inputs do formulário (Para garantir que não sejam transparentes e mantenham a cor padrão do Bootstrap) */
+.custom-input {
+    background-color: white !important;
+    border: 1px solid #ccc !important;
+    color: #495057 !important;
+}
+
+
+
+/* Alerta de Sucesso (Fundo Verde Claro do seu CSS) */
+.alert-success {
+    color: #003366 !important;
+    /* Texto Azul escuro */
+    background-color: #d4edda !important;
+    /* Fundo verde claro */
+    border-color: #c3e6cb !important;
+}
+
+/* Alerta de Erro (Fundo Vermelho Claro do seu CSS) */
+.alert-danger {
+    color: #A52A2A !important;
+    /* Texto Marrom escuro */
+    background-color: #fcc !important;
+    /* Fundo vermelho claro */
+    border-color: #A52A2A !important;
+}
+
+/* Alerta de Estoque Baixo (Customizado para Azul Acinzentado do seu CSS) */
+.custom-alert-warning {
+    color: #212529 !important;
+    background-color: #fcd378 !important;
+    border-color: #FFB81C !important;
+    font-weight: bold;
+}
+
+
+
+/* Container da Tabela */
+.custom-table-container {
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Cabeçalho da Tabela */
+.table thead {
+    background-color: #6C7A89 !important;
+    color: white !important;
+}
+
+/* Cor das linhas zebradas (Bootstrap padrão já é bom, mas o hover precisa ser personalizado) */
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+/* Efeito Hover na Tabela */
+.table tbody tr:hover {
+    background-color: #FFB81C !important;
+    cursor: default;
+}

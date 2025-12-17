@@ -1,0 +1,88 @@
+/*cor e fonte fixa*/
+body {
+    background-color: #D9D9D9;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* posiciona o icone de usuario para esquerda */
+#icone-usuario {
+    height: 30px;
+    width: auto;
+    cursor: pointer;
+    margin-left: auto;
+    margin-right: 15px;
+}
+
+
+/* DIV DO QUADRADO GRANDE amarelo */
+.cards {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+/* Estilo do Card Principal (fundo amarelo) */
+/* o  !important Ignora todas as regras de prioridade e usa aque esta com ele, não importa o que aconteça*/
+.cadastro {
+    background-color: #fcd378 !important; /*Serve para deixar como cor prioridade*/
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    padding: 30px;
+    width: 100%;
+    max-width: 500px;
+}
+
+/* Inputs do formulário, tamanho, fonte, cores */
+#ids {
+    width: calc(100% - 10px);
+    padding: 8px;
+    margin: 5px 0 15px 0;
+    border: 1px solid #ccc !important;
+    border-radius: 4px;
+    box-sizing: border-box;
+    background-color: white !important;
+    color: #495057 !important;
+}
+
+/* Botão Enviar, cores, fontes, tamanho */
+#env {
+    background-color: #E0E0E0 !important;
+    color: black !important;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+    margin-top: 20px;
+}
+
+#env:hover {
+    background-color: #cccccc !important;
+}
+
+/* Mensagem de sucesso do PHP, cor, tamanho, fonte */
+.text {
+    color: #003366 !important;
+    background-color: #d4edda !important;
+    border: 1px solid #c3e6cb !important;
+    padding: 10px;
+    margin: 10px auto;
+    width: 80%;
+    max-width: 500px;
+    text-align: center;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* Estilo para a mensagem de conexão bem-sucedida, cor, alinhamento, margin */
+p:first-of-type {
+    color: #003366;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 10px;
+}
